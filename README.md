@@ -4,7 +4,7 @@ A simple netcat-based client/server application containerized with Docker, demon
 
 ## Build
 
-    docker build --build-arg REPO_URL=https://github.com/YOUR_USERNAME/YOUR_REPO.git -t cs2600-final .
+    docker build --build-arg REPO_URL=https://github.com/cgulsby/CS2600-Final.git -t cgulsby2600/cs2600-final .
 
 ## Run (Server)
 
@@ -12,7 +12,7 @@ A simple netcat-based client/server application containerized with Docker, demon
 
 ## Run (Client)
 
-    docker run cs2600-final ./client.sh <server_ip> 8080
+    docker run cgulsby2600/cs2600-final ./client.sh <server_ip> 8080
 
 ## Files
 
